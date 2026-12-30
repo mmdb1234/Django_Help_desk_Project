@@ -12,4 +12,4 @@ class CustomUserAdmin(UserAdmin):
         ('اطلاعات اضافی', {'fields': ('role', 'phone', 'avatar')}),
     )
 
-admin.site.register(User, UserAdmin)
+admin.site.register(User, CustomUserAdmin)
